@@ -4,13 +4,17 @@ plugins {
 version = project.mod_version
 group = project.maven_group
 base { archivesName = project.archives_base_name }
-repositories { mavenCentral() }
+repositories {
+    maven { url = 'https://maven.fabricmc.net/' }
+    mavenCentral()
+}
 loom { accessWidenerPath = file('src/main/resources/freecam.accesswidener') }
 dependencies {
     minecraft "com.mojang:minecraft:${project.minecraft_version}"
     implementation "net.fabricmc:fabric-loader:${project.loader_version}"
-    implementation fileTree(dir: 'src/main/resources/META-INF/jars', include: ['*.jar'])
-    compileOnly files('libs/modmenu-21.0.0.jar')
+    implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+    implementation fileTree(dir: 'src/main/resources/META-INF/jars', include: ['cloth-config-*.jar'])
+    compileOnly files('libs/modmenu-22.0.0-rc.3.jar')
 }
 java {
     toolchain.languageVersion = JavaLanguageVersion.of(25)
@@ -23,7 +27,7 @@ tasks.withType(JavaCompile).configureEach {
 processResources {
     inputs.property 'version', project.version
     filesMatching('fabric.mod.json') {
-        filter { line -> line.replace('"1.1.7+26.3"', '"' + project.version + '"') }
+        filter { line -> line.replace('"1.1.7+26.4"', '"' + project.version + '"') }
     }
 }
 jar {

@@ -6,7 +6,6 @@ import net.minecraft.client.renderer.LevelRenderer;
 import net.minecraft.client.renderer.SubmitNodeStorage;
 import net.minecraft.client.renderer.state.level.CameraRenderState;
 import net.xolt.freecam.fabric.BoundaryRenderer;
-import org.joml.Vector4f;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
@@ -34,8 +33,6 @@ public class BoundaryMixin {
       boolean renderBlockOutline,
       CameraRenderState cameraState,
       GpuBufferSlice fogBuffer,
-      Vector4f clearColor,
-      boolean blit,
       boolean renderSky,
       CallbackInfo ci
    ) {

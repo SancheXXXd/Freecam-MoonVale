@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "moonvalefreecam",
-  "version": "1.1.7+26.3",
+  "version": "1.1.7+26.4",
   "environment": "client",
   "entrypoints": {
     "modmenu": [
@@ -23,7 +23,7 @@
   ],
   "accessWidener": "freecam.accesswidener",
   "depends": {
-    "minecraft": ">=26.3.0 <26.4.0-0",
+    "minecraft": ">=26.4.0 <26.5.0-0",
     "fabricloader": ">=0.18.0",
     "fabric-api-base": "*",
     "fabric-key-mapping-api-v1": "*",
@@ -58,25 +58,7 @@
   },
   "jars": [
     {
-      "file": "META-INF/jars/cloth-config-fabric-26.3.158.jar"
-    },
-    {
-      "file": "META-INF/jars/fabric-api-base-2.0.6+fcdff87f02.jar"
-    },
-    {
-      "file": "META-INF/jars/fabric-key-mapping-api-v1-2.0.8+3434d6d902.jar"
-    },
-    {
-      "file": "META-INF/jars/fabric-lifecycle-events-v1-4.1.9+ffef5f6702.jar"
-    },
-    {
-      "file": "META-INF/jars/fabric-message-api-v1-7.0.10+3434d6d902.jar"
-    },
-    {
-      "file": "META-INF/jars/fabric-resource-loader-v1-3.0.4+fcdff87f02.jar"
-    },
-    {
-      "file": "META-INF/jars/mixinextras-fabric-0.5.5.jar"
+      "file": "META-INF/jars/cloth-config-fabric-26.4.162.jar"
     }
   ]
 }
